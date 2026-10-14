@@ -3,3 +3,7 @@
 k3s_server_url: "https://192.168.8.167:6443"
 k3s_node_token: "K10a61b47a78523de8f0c6cecd3cb355a12834258ec99af37972449a0c4156f8023::am1cw5.t94qijv08uyvxp4h"
 k3s_install_script: "https://get.k3s.io"
+
+# k8s vars
+VARS_ADAPTER_NAME: enp0s8
+VARS_IP_RANGE_FOR_INGRESS: "192.168.56.30-192.168.56.40"
